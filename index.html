@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Adam Keyes — Frontend Developer</title>
+  <link rel="icon" type="image/svg+xml" href="milogo.ico" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="sass/app.css" />
+</head>
+<body>
+
+  <!-- ===== HEADER / NAV ===== -->
+  <header class="header">
+    <a href="#" class="header__logo">adamkeyes</a>
+    <nav class="header__social" aria-label="Social media links">
+      <a href="#" aria-label="GitHub">
+        <svg xmlns="http://www.w3.org/2000/svg" width="25" height="24" viewBox="0 0 25 24" fill="none"><path fill-rule="evenodd" clip-rule="evenodd" d="M12.3 0C5.506 0 0 5.506 0 12.3c0 5.444 3.531 10.064 8.427 11.692.616.112.84-.267.84-.595 0-.294-.011-1.072-.016-2.104-3.428.745-4.151-1.653-4.151-1.653-.561-1.424-1.37-1.802-1.37-1.802-1.12-.765.085-.75.085-.75 1.238.086 1.889 1.27 1.889 1.27 1.101 1.886 2.888 1.34 3.592 1.025.112-.796.431-1.34.784-1.648-2.736-.311-5.613-1.367-5.613-6.082 0-1.344.48-2.442 1.267-3.303-.127-.312-.549-1.563.12-3.258 0 0 1.033-.331 3.384 1.261a11.78 11.78 0 0 1 3.082-.415c1.045.005 2.098.141 3.082.415 2.35-1.592 3.381-1.261 3.381-1.261.671 1.695.249 2.946.122 3.258.789.861 1.264 1.959 1.264 3.303 0 4.727-2.881 5.767-5.624 6.072.442.38.835 1.13.835 2.277 0 1.644-.015 2.97-.015 3.372 0 .330.221.712.847.592C20.873 22.358 24.6 17.741 24.6 12.3 24.6 5.506 19.094 0 12.3 0Z" fill="currentColor"/></svg>
+      </a>
+      <a href="#" aria-label="Frontend Mentor">
+        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"><path d="M12 0C5.372 0 0 5.372 0 12s5.372 12 12 12 12-5.372 12-12S18.628 0 12 0Zm-1.25 6.25v11.5L6.5 14l-1.5 1.5-4-4 4-4L6.5 9l4.25-2.75Zm2.5 0L17.5 9l1.5-1.5 4 4-4 4L17.5 14l-4.25 3.75V6.25Z" fill="currentColor"/></svg>
+      </a>
+      <a href="#" aria-label="LinkedIn">
+        <svg xmlns="http://www.w3.org/2000/svg" width="25" height="24" viewBox="0 0 25 24" fill="none"><path d="M5.551 3.306c0 1.258-.96 2.306-2.55 2.306C1.46 5.612.5 4.564.5 3.306.5 2.015 1.492 1 3.033 1c1.59 0 2.518 1.015 2.518 2.306ZM.663 22.5V7.554h4.73V22.5H.663Zm7.387 0V7.554h4.729v2.012h.065c.66-1.24 2.267-2.547 4.664-2.547 4.99 0 5.909 3.275 5.909 7.535V22.5h-4.73v-7.012c0-1.667-.033-3.809-2.336-3.809-2.339 0-2.697 1.821-2.697 3.69V22.5H8.05Z" fill="currentColor"/></svg>
+      </a>
+      <a href="#" aria-label="Twitter">
+        <svg xmlns="http://www.w3.org/2000/svg" width="25" height="24" viewBox="0 0 25 24" fill="none"><path d="M24.5 2.887a10.024 10.024 0 0 1-2.889.792A5.04 5.04 0 0 0 23.818 1a10.048 10.048 0 0 1-3.195 1.221A5.024 5.024 0 0 0 12.49 6.71a14.252 14.252 0 0 1-10.344-5.244 5.023 5.023 0 0 0 1.554 6.702A4.99 4.99 0 0 1 1.42 7.8v.062a5.027 5.027 0 0 0 4.028 4.923 5.05 5.05 0 0 1-2.268.086 5.028 5.028 0 0 0 4.693 3.489A10.076 10.076 0 0 1 .5 18.458a14.21 14.21 0 0 0 7.696 2.255c9.236 0 14.284-7.649 14.284-14.284 0-.218-.006-.435-.015-.65A10.2 10.2 0 0 0 24.5 2.887Z" fill="currentColor"/></svg>
+      </a>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- ===== HERO ===== -->
+    <section class="hero">
+      <img src="img/pattern-rings.svg" alt="" class="hero__rings" aria-hidden="true" />
+      <div class="hero__image-wrap">
+        <img src="img/adam.jpeg" alt="Adam Keyes" class="hero__image" />
+        <img src="img/pattern-circle.svg" alt="" class="hero__circle" aria-hidden="true" />
+      </div>
+      <div class="hero__content">
+        <h1 class="hero__title">
+          Nice to<br />meet you!<br />I'm <span class="hero__name">Adam Keyes</span>.
+        </h1>
+        <p class="hero__text">
+          Based in the UK, I'm a front-end developer passionate about
+          building accessible web apps that users love.
+        </p>
+        <a href="#contact" class="hero__cta">Contact Me</a>
+      </div>
+    </section>
+
+    <!-- ===== SKILLS ===== -->
+    <section class="skills" aria-label="Skills">
+      <hr class="skills__line" />
+      <ul class="skills__list">
+        <li class="skills__item">
+          <h2 class="skills__name">HTML</h2>
+          <p class="skills__exp">4 Years Experience</p>
+        </li>
+        <li class="skills__item">
+          <h2 class="skills__name">CSS</h2>
+          <p class="skills__exp">4 Years Experience</p>
+        </li>
+        <li class="skills__item">
+          <h2 class="skills__name">Javascript</h2>
+          <p class="skills__exp">4 Years Experience</p>
+        </li>
+        <li class="skills__item">
+          <h2 class="skills__name">Accessibility</h2>
+          <p class="skills__exp">4 Years Experience</p>
+        </li>
+        <li class="skills__item">
+          <h2 class="skills__name">React</h2>
+          <p class="skills__exp">3 Years Experience</p>
+        </li>
+        <li class="skills__item">
+          <h2 class="skills__name">Sass</h2>
+          <p class="skills__exp">3 Years Experience</p>
+        </li>
+      </ul>
+      <hr class="skills__line" />
+    </section>
+
+    <!-- ===== PROJECTS ===== -->
+    <section class="projects" aria-label="Projects">
+      <div class="projects__header">
+        <h2 class="projects__title">Projects</h2>
+        <a href="#contact" class="projects__cta">Contact Me</a>
+      </div>
+      <ul class="projects__grid">
+        <li class="projects__item">
+          <div class="projects__img-wrap">
+            <img src="img/1-small.webp" alt="Design Portfolio project" />
+            <div class="projects__overlay">
+              <a href="#" class="projects__link">View Project</a>
+              <a href="#" class="projects__link">View Code</a>
+            </div>
+          </div>
+          <h3 class="projects__name">Design Portfolio</h3>
+          <p class="projects__tags">HTML &nbsp; CSS</p>
+        </li>
+        <li class="projects__item">
+          <div class="projects__img-wrap">
+            <img src="img/2-small.webp" alt="E-Learning Landing Page project" />
+            <div class="projects__overlay">
+              <a href="#" class="projects__link">View Project</a>
+              <a href="#" class="projects__link">View Code</a>
+            </div>
+          </div>
+          <h3 class="projects__name">E-Learning Landing Page</h3>
+          <p class="projects__tags">HTML &nbsp; CSS</p>
+        </li>
+        <li class="projects__item">
+          <div class="projects__img-wrap">
+            <img src="img/3-small.webp" alt="Todo Web App project" />
+            <div class="projects__overlay">
+              <a href="#" class="projects__link">View Project</a>
+              <a href="#" class="projects__link">View Code</a>
+            </div>
+          </div>
+          <h3 class="projects__name">Todo Web App</h3>
+          <p class="projects__tags">HTML &nbsp; CSS &nbsp; Javascript</p>
+        </li>
+        <li class="projects__item">
+          <div class="projects__img-wrap">
+            <img src="img/4-small.webp" alt="Entertainment Web App project" />
+            <div class="projects__overlay">
+              <a href="#" class="projects__link">View Project</a>
+              <a href="#" class="projects__link">View Code</a>
+            </div>
+          </div>
+          <h3 class="projects__name">Entertainment Web App</h3>
+          <p class="projects__tags">HTML &nbsp; CSS &nbsp; Javascript</p>
+        </li>
+        <li class="projects__item">
+          <div class="projects__img-wrap">
+            <img src="img/5-small.webp" alt="Memory Game project" />
+            <div class="projects__overlay">
+              <a href="#" class="projects__link">View Project</a>
+              <a href="#" class="projects__link">View Code</a>
+            </div>
+          </div>
+          <h3 class="projects__name">Memory Game</h3>
+          <p class="projects__tags">HTML &nbsp; CSS &nbsp; Javascript</p>
+        </li>
+        <li class="projects__item">
+          <div class="projects__img-wrap">
+            <img src="img/6-small.webp" alt="Art Gallery Showcase project" />
+            <div class="projects__overlay">
+              <a href="#" class="projects__link">View Project</a>
+              <a href="#" class="projects__link">View Code</a>
+            </div>
+          </div>
+          <h3 class="projects__name">Art Gallery Showcase</h3>
+          <p class="projects__tags">HTML &nbsp; CSS &nbsp; Javascript</p>
+        </li>
+      </ul>
+    </section>
+
+    <!-- ===== CONTACT ===== -->
+    <section class="contact" id="contact" aria-label="Contact">
+      <img src="img/pattern-rings.svg" alt="" class="contact__rings" aria-hidden="true" />
+      <div class="contact__content">
+        <h2 class="contact__title">Contact</h2>
+        <p class="contact__text">
+          I would love to hear about your project and how I could help.
+          Please fill in the form, and I'll get back to you as soon as possible.
+        </p>
+      </div>
+      <form class="contact__form" novalidate>
+        <div class="form__group">
+          <input type="text" name="name" placeholder="NAME" class="form__input" />
+        </div>
+        <div class="form__group">
+          <input type="email" name="email" placeholder="EMAIL" class="form__input" />
+          <span class="form__error">Sorry, invalid format here</span>
+        </div>
+        <div class="form__group">
+          <textarea name="message" placeholder="MESSAGE" class="form__input form__textarea"></textarea>
+        </div>
+        <button type="submit" class="form__submit">Send Message</button>
+      </form>
+    </section>
+
+  </main>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <a href="#" class="footer__logo">adamkeyes</a>
+    <nav class="footer__social" aria-label="Social media links">
+      <a href="#" aria-label="GitHub">
+        <svg xmlns="http://www.w3.org/2000/svg" width="25" height="24" viewBox="0 0 25 24" fill="none"><path fill-rule="evenodd" clip-rule="evenodd" d="M12.3 0C5.506 0 0 5.506 0 12.3c0 5.444 3.531 10.064 8.427 11.692.616.112.84-.267.84-.595 0-.294-.011-1.072-.016-2.104-3.428.745-4.151-1.653-4.151-1.653-.561-1.424-1.37-1.802-1.37-1.802-1.12-.765.085-.75.085-.75 1.238.086 1.889 1.27 1.889 1.27 1.101 1.886 2.888 1.34 3.592 1.025.112-.796.431-1.34.784-1.648-2.736-.311-5.613-1.367-5.613-6.082 0-1.344.48-2.442 1.267-3.303-.127-.312-.549-1.563.12-3.258 0 0 1.033-.331 3.384 1.261a11.78 11.78 0 0 1 3.082-.415c1.045.005 2.098.141 3.082.415 2.35-1.592 3.381-1.261 3.381-1.261.671 1.695.249 2.946.122 3.258.789.861 1.264 1.959 1.264 3.303 0 4.727-2.881 5.767-5.624 6.072.442.38.835 1.13.835 2.277 0 1.644-.015 2.97-.015 3.372 0 .330.221.712.847.592C20.873 22.358 24.6 17.741 24.6 12.3 24.6 5.506 19.094 0 12.3 0Z" fill="currentColor"/></svg>
+      </a>
+      <a href="#" aria-label="Frontend Mentor">
+        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"><path d="M12 0C5.372 0 0 5.372 0 12s5.372 12 12 12 12-5.372 12-12S18.628 0 12 0Zm-1.25 6.25v11.5L6.5 14l-1.5 1.5-4-4 4-4L6.5 9l4.25-2.75Zm2.5 0L17.5 9l1.5-1.5 4 4-4 4L17.5 14l-4.25 3.75V6.25Z" fill="currentColor"/></svg>
+      </a>
+      <a href="#" aria-label="LinkedIn">
+        <svg xmlns="http://www.w3.org/2000/svg" width="25" height="24" viewBox="0 0 25 24" fill="none"><path d="M5.551 3.306c0 1.258-.96 2.306-2.55 2.306C1.46 5.612.5 4.564.5 3.306.5 2.015 1.492 1 3.033 1c1.59 0 2.518 1.015 2.518 2.306ZM.663 22.5V7.554h4.73V22.5H.663Zm7.387 0V7.554h4.729v2.012h.065c.66-1.24 2.267-2.547 4.664-2.547 4.99 0 5.909 3.275 5.909 7.535V22.5h-4.73v-7.012c0-1.667-.033-3.809-2.336-3.809-2.339 0-2.697 1.821-2.697 3.69V22.5H8.05Z" fill="currentColor"/></svg>
+      </a>
+      <a href="#" aria-label="Twitter">
+        <svg xmlns="http://www.w3.org/2000/svg" width="25" height="24" viewBox="0 0 25 24" fill="none"><path d="M24.5 2.887a10.024 10.024 0 0 1-2.889.792A5.04 5.04 0 0 0 23.818 1a10.048 10.048 0 0 1-3.195 1.221A5.024 5.024 0 0 0 12.49 6.71a14.252 14.252 0 0 1-10.344-5.244 5.023 5.023 0 0 0 1.554 6.702A4.99 4.99 0 0 1 1.42 7.8v.062a5.027 5.027 0 0 0 4.028 4.923 5.05 5.05 0 0 1-2.268.086 5.028 5.028 0 0 0 4.693 3.489A10.076 10.076 0 0 1 .5 18.458a14.21 14.21 0 0 0 7.696 2.255c9.236 0 14.284-7.649 14.284-14.284 0-.218-.006-.435-.015-.65A10.2 10.2 0 0 0 24.5 2.887Z" fill="currentColor"/></svg>
+      </a>
+    </nav>
+  </footer>
+
+</body>
+</html>
